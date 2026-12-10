@@ -1,0 +1,106 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DETAILS DE L'EXPERT"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextView
+            android:id="@+id/detailNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Specialite"
+            android:textSize="18sp"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tarif"
+            android:textSize="18sp"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailTelephone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Telephone"
+            android:textSize="18sp"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Email"
+            android:textSize="18sp"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailDisponibilite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Disponibilite"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailPosition"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Intervenant n°1 sur 12"
+            android:textSize="16sp"
+            android:textColor="#1565C0"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <Button
+            android:id="@+id/btnAppeler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Appeler"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnLocaliser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Localiser" />
+
+        <Button
+            android:id="@+id/btnDevis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Demander un devis" />
+
+    </LinearLayout>
+
+</ScrollView>

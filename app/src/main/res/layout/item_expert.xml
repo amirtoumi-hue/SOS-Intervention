@@ -1,0 +1,62 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rowExpert"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/imageSpecialite"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@android:drawable/ic_menu_myplaces"
+        android:contentDescription="Icone expert"
+        android:layout_marginEnd="12dp" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textNom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom de l'expert"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#212121" />
+
+        <TextView
+            android:id="@+id/textSpecialite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Specialite"
+            android:textSize="14sp"
+            android:textColor="#555555" />
+
+        <TextView
+            android:id="@+id/textTarif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="45 DT/h"
+            android:textSize="14sp"
+            android:textColor="#1565C0" />
+
+        <TextView
+            android:id="@+id/textDisponibilite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Disponible"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:textColor="#2E7D32" />
+
+    </LinearLayout>
+
+</LinearLayout>
